@@ -1,0 +1,7 @@
+/* Background Image එක repeat නොවී මුළු Screen එකම cover වෙන්න මෙතනින් සකස් කරලා තියෙනවා */
+.login-bg-container {
+  background-image: url('../../assets/login.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}

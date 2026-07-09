@@ -1,0 +1,109 @@
+/* Dashboard එකේ scrollbars සහ layout එක පාලනය කිරීමට */
+.dashboard-container {
+  font-family: 'Inter', sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(251, 191, 36, 0.16), transparent 24%),
+    radial-gradient(circle at bottom right, rgba(0, 0, 0, 0.08), transparent 28%),
+    linear-gradient(180deg, #0b0f14 0%, #111827 34%, #f6f7fb 34%, #f6f7fb 100%);
+  color: #000000;
+}
+
+.dashboard-stage {
+  background: linear-gradient(180deg, rgba(17, 24, 39, 0.96) 0%, rgba(17, 24, 39, 0.96) 24%, rgba(246, 247, 251, 1) 24%, rgba(246, 247, 251, 1) 100%);
+}
+
+.sidebar-panel {
+  background: linear-gradient(180deg, #0b0f14 0%, #111827 100%);
+  border-right: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: inset -1px 0 0 rgba(255, 255, 255, 0.03);
+}
+
+.right-panel {
+  background: linear-gradient(180deg, #ffffff 0%, #f9fafb 100%);
+  border-left: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.command-header {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(135deg, rgba(15, 23, 42, 0.98), rgba(251, 191, 36, 0.7)),
+    radial-gradient(circle at top right, rgba(255, 255, 255, 0.22), transparent 28%);
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.18);
+}
+
+.command-header::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(120deg, rgba(255, 255, 255, 0.1) 0 1px, transparent 1px 100%),
+    linear-gradient(0deg, rgba(255, 255, 255, 0.07) 0 1px, transparent 1px 100%);
+  background-size: 42px 42px;
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+.command-header > * {
+  position: relative;
+  z-index: 1;
+}
+
+.stats-dock {
+  min-width: 240px;
+}
+
+.dock-chip {
+  min-height: 84px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(14px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.dock-chip strong {
+  font-size: 1.5rem;
+  line-height: 1;
+  color: #fff4cc;
+}
+
+.metric-card,
+.panel-card,
+.invoice-chip {
+  border-radius: 22px;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 16px 38px rgba(15, 23, 42, 0.06);
+}
+
+.metric-card {
+  padding: 1.25rem;
+}
+
+.panel-card {
+  padding: 1.5rem;
+}
+
+.invoice-chip {
+  padding: 0.85rem;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #e5eef4;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #d4a017;
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #a67c00;
+}
